@@ -1,5 +1,5 @@
 # sexual-dimorphism-Müllerian-mimicry
-Codes and raw data accompanying the manuscript "Sexual difference in defense and the evolution of sexual dimorphism in Müllerian mimicry"
+Codes and raw data accompanying the manuscript "Sexual difference in defense and the evolution of sexual dimorphism in Müllerian mimicry". Simulations datasets can be accessed at https://doi.org/10.5281/zenodo.24913305.
 
 **Datasets:**
 
@@ -53,13 +53,17 @@ Codes and raw data accompanying the manuscript "Sexual difference in defense and
 
 6. color_pref_W.csv: simulation data when both the color and preference loci are on the minor sex chromosome, with heterogametic females
 
+- Column names and definitions are the same as in color_W_pref_auto.csv
+
+7. color_W_pref_auto_p0_2.csv: simulation data when the color locus is on the minor sex chromosome and preference locus is on autosome, with heterogametic females. The frequencies of the C1 and P1 alleles were to 0.6, 0.7, 0.8, 0.9, 0.99, and 0.999 at the start of separate simulationins.
+
 - Column names and definitions are the same as in color_W_pref_auto.csv 
 
 **R codes:**
 
 1. analysis_color_Z_pref_auto_female_hete.R: codes for analyzing color_Z_pref_auto_2.csv
 2. analysis_color_Z_pref_auto_female_homo.R: codes for analyzing color_Z_pref_auto_female_homo.csv
-3. analysis_color_W_pref_auto_female_hete.R: codes for analyzing color_W_pref_auto_2.csv
+3. analysis_color_W_pref_auto_female_hete.R: codes for analyzing color_W_pref_auto_2.csv and color_W_pref_auto_p0_2.csv
 4. analysis_color_W_pref_auto_female_homo.R: codes for analyzing color_W_pref_auto_female_homo.csv
 5. analysis_color_pref_Z.R: codes for analyzing color_pref_Z.csv
 6. analysis_color_pref_W.R: codes for analyzing color_pref_W.csv
